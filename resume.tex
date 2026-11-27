@@ -50,23 +50,13 @@
 }
 
 % #1 role  #2 organization/location  #3 dates  #4 manager/supervisor  #5 achievement
-% Left: role + work; right: dates, organization (bold), manager.
+% Row 1: role (left) / company (right). Row 2: manager (left) / dates (right).
+% Then the full-width achievement line.
 \newcommand{\expentry}[5]{%
-  \noindent
-  \begin{minipage}[t]{0.60\linewidth}
-    \raggedright\textbf{#1}\\[2pt]
-    \begin{itemize}
-      \item #5
-    \end{itemize}
-  \end{minipage}%
-  \hfill
-  \begin{minipage}[t]{0.38\linewidth}
-    \raggedleft
-    \textbf{#2}\par
-    #3\par
-    \ifx&#4&\else#4\par\fi
-  \end{minipage}\par
-  \addvspace{5.5pt}
+  \textbf{#1}\hfill\textbf{#2}\par
+  \ifx&#4&\else#4\fi\hfill\textit{#3}\par
+  #5\par
+  \addvspace{6pt}
 }
 
 \newcommand{\me}[1]{\textbf{#1}}

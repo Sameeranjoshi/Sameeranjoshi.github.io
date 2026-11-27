@@ -53,18 +53,18 @@
 % Left: role + work; right: dates, organization (bold), manager.
 \newcommand{\expentry}[5]{%
   \noindent
-  \begin{minipage}[t]{0.68\linewidth}
+  \begin{minipage}[t]{0.60\linewidth}
     \raggedright\textbf{#1}\\[2pt]
     \begin{itemize}
       \item #5
     \end{itemize}
   \end{minipage}%
   \hfill
-  \begin{minipage}[t]{0.30\linewidth}
+  \begin{minipage}[t]{0.38\linewidth}
     \raggedleft
-    #3\par
     \textbf{#2}\par
-    \ifx&#4&\else{\small #4}\par\fi
+    #3\par
+    \ifx&#4&\else#4\par\fi
   \end{minipage}\par
   \addvspace{5pt}
 }

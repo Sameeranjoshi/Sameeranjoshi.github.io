@@ -42,10 +42,11 @@
 
 % #1 degree  #2 institution/location  #3 dates  #4 optional detail
 \newcommand{\eduentry}[4]{%
-  \textbf{#1}\hfill #3\par
-  \textit{#2}\par
+  {\textbf{#1}, \textit{#2}%
+   \unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfill
+   \mbox{#3}\parfillskip=0pt\par}
   #4\par
-  \addvspace{4pt}
+  \addvspace{2pt}
 }
 
 % #1 role  #2 organization/location  #3 dates  #4 manager/supervisor  #5 achievement

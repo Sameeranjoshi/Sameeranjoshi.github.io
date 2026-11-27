@@ -50,13 +50,23 @@
 }
 
 % #1 role  #2 organization/location  #3 dates  #4 manager/supervisor  #5 achievement
+% Left: role + work; right: dates, organization (bold), manager.
 \newcommand{\expentry}[5]{%
-  \textbf{#1}\hfill #3\par
-  \textit{#2}\hfill {\small #4}\par
-  \begin{itemize}
-    \item #5
-  \end{itemize}
-  \addvspace{3pt}
+  \noindent
+  \begin{minipage}[t]{0.68\linewidth}
+    \raggedright\textbf{#1}\\[2pt]
+    \begin{itemize}
+      \item #5
+    \end{itemize}
+  \end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.30\linewidth}
+    \raggedleft
+    #3\par
+    \textbf{#2}\par
+    \ifx&#4&\else{\small #4}\par\fi
+  \end{minipage}\par
+  \addvspace{5pt}
 }
 
 \newcommand{\me}[1]{\textbf{#1}}
@@ -83,19 +93,19 @@
 
 \section*{Industry Experience}
 
-\expentry{Compiler Intern, CSL Compiler Team}{Cerebras Systems}{May 2026 -- Aug 2026}{Manager: Salem Derisavi.}{%
+\expentry{Compiler Intern, CSL Compiler Team}{Cerebras Systems, California}{May 2026 -- Aug 2026}{Manager: Salem Derisavi}{%
 Worked on the CSL compiler team; built a non-actor-based programming model in MLIR to automatically generate CSL code.}
 
-\expentry{Compiler Intern, AIE Accelerator (NPU)}{AMD, Campbell, CA}{May 2025 -- Aug 2025}{Manager: Mahesh Ravishankar.}{%
+\expentry{Compiler Intern, AIE Accelerator (NPU)}{AMD, California}{May 2025 -- Aug 2025}{Manager: Mahesh Ravishankar}{%
 Worked on vectorization support in the AMD NPU and IREE compiler stack.}
 
-\expentry{Research Intern, Technical PhD}{Argonne National Laboratory, Lemont, IL}{May 2024 -- Aug 2024}{Supervisor: Dr. Siddhisanket Raskar.}{%
+\expentry{Research Intern, Technical PhD}{Argonne National Lab, Illinois}{May 2024 -- Aug 2024}{Supervisor: Dr. Siddhisanket Raskar}{%
 Worked on ALCF AI testbed hardware and the GraphCore backend for DaCe.}
 
-\expentry{CPU Compiler Engineer, Full Time}{AMD, Bangalore, India}{Jun 2019 -- Jun 2022}{}{%
+\expentry{CPU Compiler Engineer, Full Time}{AMD, India}{Jun 2019 -- Jun 2022}{}{%
 Worked on Flang, performance analysis tooling (internal conference paper), and verification of LLVM.}
 
-\expentry{Undergraduate Researcher, GCC Project}{Remote}{Jun 2018 -- Apr 2019}{Mentor: Andi Kleen.}{%
+\expentry{Undergraduate Researcher, GCC Project}{Remote}{Jun 2018 -- Apr 2019}{Mentor: Andi Kleen}{%
 Extended Csmith with GNU C language extensions and found 12 critical bugs in the GCC upstream compiler.}
 
 \section*{Publications}

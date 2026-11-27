@@ -1,6 +1,6 @@
 \documentclass[10pt]{article}
 
-\usepackage[top=0.55in, bottom=0.55in, left=0.8in, right=0.8in]{geometry}
+\usepackage[top=0.5in, bottom=0.5in, left=0.8in, right=0.8in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{mathpazo}
 \usepackage{microtype}
@@ -23,18 +23,18 @@
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\linespread{0.96}\selectfont
+\linespread{1.0}\selectfont
 
 \titleformat{\section}
   {\normalfont\scshape\large}
   {}{0em}{}
   [{\color{rule}\titlerule[0.8pt]}]
-\titlespacing{\section}{0pt}{6pt}{6pt}
+\titlespacing{\section}{0pt}{8pt}{6pt}
 
 \setlist[itemize]{
   leftmargin=1.4em,
   labelsep=0.45em,
-  itemsep=1pt,
+  itemsep=1.5pt,
   topsep=1pt,
   partopsep=0pt,
   parsep=0pt
@@ -46,7 +46,7 @@
    \unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfill
    \mbox{#3}\parfillskip=0pt\par}
   #4\par
-  \addvspace{2pt}
+  \addvspace{3pt}
 }
 
 % #1 role  #2 organization/location  #3 dates  #4 manager/supervisor  #5 achievement
@@ -66,7 +66,7 @@
     #3\par
     \ifx&#4&\else#4\par\fi
   \end{minipage}\par
-  \addvspace{5pt}
+  \addvspace{5.5pt}
 }
 
 \newcommand{\me}[1]{\textbf{#1}}
@@ -74,7 +74,7 @@
 \begin{document}
 % article supports only 10pt, 11pt, and 12pt class options; set the intended
 % 10.5pt body type explicitly.
-\fontsize{10.5pt}{12.5pt}\selectfont
+\fontsize{10.5pt}{12.8pt}\selectfont
 
 \begin{center}
   {\LARGE \textbf{Sameeran Joshi}}\\[4pt]

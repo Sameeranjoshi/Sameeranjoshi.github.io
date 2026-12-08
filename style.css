@@ -175,6 +175,20 @@ p {
   filter: brightness(0) invert(1);
 }
 
+.social-link-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: inherit;
+}
+
+.social-link:hover .social-link-text,
+.social-link:focus-visible .social-link-text {
+  color: #fff;
+}
+
 .social-link::after {
   position: absolute;
   top: calc(100% + 8px);

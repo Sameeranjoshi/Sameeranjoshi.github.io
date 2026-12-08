@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI · Sameeran Joshi</title>
+  <meta name="description" content="AI projects built by Sameeran Joshi.">
+  <script>
+    (function () {
+      var savedTheme = null;
+      var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      try {
+        savedTheme = localStorage.getItem("theme");
+      } catch (error) {
+        savedTheme = null;
+      }
+      var theme = savedTheme || (prefersDark ? "dark" : "light");
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    }());
+  </script>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .ai-index {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 72px 28px;
+    }
+    .ai-index .back {
+      display: inline-block;
+      margin-bottom: 36px;
+      color: var(--ink);
+    }
+    .ai-index h1 {
+      margin: 0 0 12px;
+    }
+    .ai-index .project-list {
+      list-style: none;
+      margin: 36px 0 0;
+      padding: 0;
+    }
+    .ai-index .project-list li {
+      border-top: 1px solid var(--line);
+      padding: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="ai-index">
+    <a class="back" href="/">&larr; Home</a>
+    <h1>AI</h1>
+    <p>Things I build with AI. New projects will be listed below.</p>
+
+    <ul class="project-list">
+      <!-- Add projects here, for example:
+      <li><a href="/AI/project-name/">Project name</a> &middot; one-line description</li>
+      -->
+    </ul>
+  </main>
+
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (error) {}
+      if (saved) { document.documentElement.dataset.theme = saved; document.documentElement.style.colorScheme = saved; }
+    }());
+  </script>
+</body>
+</html>
